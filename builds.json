@@ -18326,7 +18326,67 @@
 		"buildId": "92f62805414d5da81fdfb05e83235a6a35c7703c40cfd60ac3bafe969f65c283",
 		"build": {
 			"img": "tianon/zz-staging:amd64-92f62805414d5da81fdfb05e83235a6a35c7703c40cfd60ac3bafe969f65c283",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:4e1fac108a33668ec132348073f01c02e7ac346c5d49587b58a5bf16a6a20876",
+						"size": 2681,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "amd64",
+							"org.opencontainers.image.base.digest": "sha256:ab3b3c8c5159eebfca4376430132d53c4d425f869c765ecbe47177a030da575d",
+							"org.opencontainers.image.base.name": "debian:trixie-slim",
+							"org.opencontainers.image.created": "2026-12-01T03:53:58Z",
+							"org.opencontainers.image.ref.name": "tianon/zz-staging:amd64-92f62805414d5da81fdfb05e83235a6a35c7703c40cfd60ac3bafe969f65c283@sha256:4e1fac108a33668ec132348073f01c02e7ac346c5d49587b58a5bf16a6a20876",
+							"org.opencontainers.image.revision": "f49e831163537e5ccb65fd1bb63284a7c1046f09",
+							"org.opencontainers.image.source": "https://github.com/tianon/dockerfiles.git#f49e831163537e5ccb65fd1bb63284a7c1046f09:jenkins/weekly",
+							"org.opencontainers.image.url": "https://hub.docker.com/r/tianon/jenkins",
+							"org.opencontainers.image.version": "2.592"
+						},
+						"platform": {
+							"architecture": "amd64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:c54bbe4e806e80572a3bfcab24d4dcf1b639a78a64e0a6fcfc8bed8e6c639f79",
+						"size": 838,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "amd64",
+							"org.opencontainers.image.ref.name": "tianon/zz-staging:amd64-92f62805414d5da81fdfb05e83235a6a35c7703c40cfd60ac3bafe969f65c283@sha256:c54bbe4e806e80572a3bfcab24d4dcf1b639a78a64e0a6fcfc8bed8e6c639f79",
+							"vnd.docker.reference.digest": "sha256:4e1fac108a33668ec132348073f01c02e7ac346c5d49587b58a5bf16a6a20876",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:0b229b61c2a46fa3588b8172dc055bb6ebbda49ef1c84f275482d431cf1b9d47",
+						"size": 3376,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "amd64",
+							"org.opencontainers.image.ref.name": "tianon/zz-staging:amd64-92f62805414d5da81fdfb05e83235a6a35c7703c40cfd60ac3bafe969f65c283@sha256:0b229b61c2a46fa3588b8172dc055bb6ebbda49ef1c84f275482d431cf1b9d47",
+							"vnd.docker.reference.digest": "sha256:4e1fac108a33668ec132348073f01c02e7ac346c5d49587b58a5bf16a6a20876"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						},
+						"artifactType": "application/vnd.dev.cosign.artifact.sig.v1+json"
+					}
+				],
+				"annotations": {
+					"com.docker.official-images.bashbrew.signed-by.label": "YubiKey 4239413 Slot 82",
+					"com.docker.official-images.bashbrew.signed-by.pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEG+1HMsDDAFXQrPkPi80/P4XmMsWJ\ndD5BxdeI7uvLPArqhqsB38LcTLiZ2iTwiITRwyqHlbnjXdvByWJAdaUWNQ==\n-----END PUBLIC KEY-----",
+					"org.opencontainers.image.ref.name": "tianon/zz-staging:amd64-92f62805414d5da81fdfb05e83235a6a35c7703c40cfd60ac3bafe969f65c283@sha256:273f980ec76d1e9416ec770d98ce2ff56aefec3361d03dd9623b089752818636"
+				}
+			},
 			"sourceId": "27b84eb53414ede8dceba2f18b614d9f8345571ec44c7854c9d2fd7ddf436bc8",
 			"arch": "amd64",
 			"parents": {
@@ -18421,7 +18481,18 @@
 						"org.opencontainers.image.ref.name": "eclipse-temurin:21-jre@sha256:efbdac94c75eb3fb454923e1e312e3b4756a737bc2fc195b5d4d49f288c498b3"
 					}
 				}
-			}
+			},
+			"prodSignatures": [
+				{
+					"mediaType": "application/vnd.dev.cosign.simplesigning.v1+json",
+					"digest": "sha256:d36d55fb7cedb472a521a8cededca389d76fd150dfc525c2a9e4b20f38d7fa74",
+					"size": 1304,
+					"annotations": {
+						"dev.cosignproject.cosign/signature": "MEYCIQCc97LI5pcKuuhrtsvmHKJvgzfC8+fOq6A3uOSpbMcSYQIhAKpPhkFUzYFw4a78IpiNOM3xCeVQIHQ0q8aSW4fjU1Cd",
+						"vnd.docker.reference.digest": "sha256:4e1fac108a33668ec132348073f01c02e7ac346c5d49587b58a5bf16a6a20876"
+					}
+				}
+			]
 		},
 		"source": {
 			"sourceId": "27b84eb53414ede8dceba2f18b614d9f8345571ec44c7854c9d2fd7ddf436bc8",
@@ -18474,7 +18545,67 @@
 		"buildId": "39194154c694ace6b9dcab884ff56b8bdfc2d6e3a92044b34afdecbbc967c2e0",
 		"build": {
 			"img": "tianon/zz-staging:amd64-39194154c694ace6b9dcab884ff56b8bdfc2d6e3a92044b34afdecbbc967c2e0",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:1fd76f383db397a58aa5bba5b14be3346b7ba0d7509c9a568e8febe28084e27c",
+						"size": 2684,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "amd64",
+							"org.opencontainers.image.base.digest": "sha256:ab3b3c8c5159eebfca4376430132d53c4d425f869c765ecbe47177a030da575d",
+							"org.opencontainers.image.base.name": "debian:trixie-slim",
+							"org.opencontainers.image.created": "2026-12-01T03:54:11Z",
+							"org.opencontainers.image.ref.name": "tianon/zz-staging:amd64-39194154c694ace6b9dcab884ff56b8bdfc2d6e3a92044b34afdecbbc967c2e0@sha256:1fd76f383db397a58aa5bba5b14be3346b7ba0d7509c9a568e8febe28084e27c",
+							"org.opencontainers.image.revision": "c10380b92d71ce581fce7d385ae63c5c3655336d",
+							"org.opencontainers.image.source": "https://github.com/tianon/dockerfiles.git#c10380b92d71ce581fce7d385ae63c5c3655336d:jenkins/lts",
+							"org.opencontainers.image.url": "https://hub.docker.com/r/tianon/jenkins",
+							"org.opencontainers.image.version": "2.580.3-lts"
+						},
+						"platform": {
+							"architecture": "amd64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:4d79997b13b44b3c3f7f554cb706fad8189b31e7a39e59edbada0c8d31c3a9f1",
+						"size": 838,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "amd64",
+							"org.opencontainers.image.ref.name": "tianon/zz-staging:amd64-39194154c694ace6b9dcab884ff56b8bdfc2d6e3a92044b34afdecbbc967c2e0@sha256:4d79997b13b44b3c3f7f554cb706fad8189b31e7a39e59edbada0c8d31c3a9f1",
+							"vnd.docker.reference.digest": "sha256:1fd76f383db397a58aa5bba5b14be3346b7ba0d7509c9a568e8febe28084e27c",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:5a99b627edffcd7536fe2c7ab97b602880cfbc9140e819b77c6657d4376e5134",
+						"size": 3391,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "amd64",
+							"org.opencontainers.image.ref.name": "tianon/zz-staging:amd64-39194154c694ace6b9dcab884ff56b8bdfc2d6e3a92044b34afdecbbc967c2e0@sha256:5a99b627edffcd7536fe2c7ab97b602880cfbc9140e819b77c6657d4376e5134",
+							"vnd.docker.reference.digest": "sha256:1fd76f383db397a58aa5bba5b14be3346b7ba0d7509c9a568e8febe28084e27c"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						},
+						"artifactType": "application/vnd.dev.cosign.artifact.sig.v1+json"
+					}
+				],
+				"annotations": {
+					"com.docker.official-images.bashbrew.signed-by.label": "YubiKey 4239413 Slot 82",
+					"com.docker.official-images.bashbrew.signed-by.pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEG+1HMsDDAFXQrPkPi80/P4XmMsWJ\ndD5BxdeI7uvLPArqhqsB38LcTLiZ2iTwiITRwyqHlbnjXdvByWJAdaUWNQ==\n-----END PUBLIC KEY-----",
+					"org.opencontainers.image.ref.name": "tianon/zz-staging:amd64-39194154c694ace6b9dcab884ff56b8bdfc2d6e3a92044b34afdecbbc967c2e0@sha256:55a0c1d159c5c07436501ea0231c66017bf34545600490be5080449bf7834389"
+				}
+			},
 			"sourceId": "4636fac34bd37d17bc32a64afacfae90badebc6373068210e94e491b605f9c13",
 			"arch": "amd64",
 			"parents": {
@@ -18569,7 +18700,18 @@
 						"org.opencontainers.image.ref.name": "eclipse-temurin:21-jre@sha256:efbdac94c75eb3fb454923e1e312e3b4756a737bc2fc195b5d4d49f288c498b3"
 					}
 				}
-			}
+			},
+			"prodSignatures": [
+				{
+					"mediaType": "application/vnd.dev.cosign.simplesigning.v1+json",
+					"digest": "sha256:b7b21a0474f3c1f97e255540b2844bb256846233639f28ca6d8ffdbd582e9207",
+					"size": 1313,
+					"annotations": {
+						"dev.cosignproject.cosign/signature": "MEYCIQDqrgNAZbuuSZ9s2ADS8tvk29KWf//JpuIJLqZkJylFtgIhAKxOVhi6iK5qacp0/wG72+b1GVutrNLZ9UhpiEPOUst1",
+						"vnd.docker.reference.digest": "sha256:1fd76f383db397a58aa5bba5b14be3346b7ba0d7509c9a568e8febe28084e27c"
+					}
+				}
+			]
 		},
 		"source": {
 			"sourceId": "4636fac34bd37d17bc32a64afacfae90badebc6373068210e94e491b605f9c13",
@@ -27644,7 +27786,67 @@
 		"buildId": "a285d89e66851f9af33b5204c388f3055732faf8ac1fdd9111d7a637e0bb4879",
 		"build": {
 			"img": "tianon/zz-staging:amd64-a285d89e66851f9af33b5204c388f3055732faf8ac1fdd9111d7a637e0bb4879",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:ec60c73ab1b891fa5fc982774cb6dc27cd4de4bcc1d107503d8bfedf79fdc645",
+						"size": 1919,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "amd64",
+							"org.opencontainers.image.base.digest": "sha256:ab3b3c8c5159eebfca4376430132d53c4d425f869c765ecbe47177a030da575d",
+							"org.opencontainers.image.base.name": "debian:trixie-slim",
+							"org.opencontainers.image.created": "2026-12-01T03:54:19Z",
+							"org.opencontainers.image.ref.name": "tianon/zz-staging:amd64-a285d89e66851f9af33b5204c388f3055732faf8ac1fdd9111d7a637e0bb4879@sha256:ec60c73ab1b891fa5fc982774cb6dc27cd4de4bcc1d107503d8bfedf79fdc645",
+							"org.opencontainers.image.revision": "abba2117267e3a281dcae5d0faaba4fa1d976bd5",
+							"org.opencontainers.image.source": "https://github.com/tianon/dockerfiles.git#abba2117267e3a281dcae5d0faaba4fa1d976bd5:nolibc",
+							"org.opencontainers.image.url": "https://hub.docker.com/r/tianon/nolibc",
+							"org.opencontainers.image.version": "linux-7.3.7"
+						},
+						"platform": {
+							"architecture": "amd64",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:d86f27e322a9d23eebeef642635bbcbb11ecf63d75a9cf5b041184c2578a7883",
+						"size": 838,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "amd64",
+							"org.opencontainers.image.ref.name": "tianon/zz-staging:amd64-a285d89e66851f9af33b5204c388f3055732faf8ac1fdd9111d7a637e0bb4879@sha256:d86f27e322a9d23eebeef642635bbcbb11ecf63d75a9cf5b041184c2578a7883",
+							"vnd.docker.reference.digest": "sha256:ec60c73ab1b891fa5fc982774cb6dc27cd4de4bcc1d107503d8bfedf79fdc645",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:5366be6f564aece00c8b7b809a2bf784479869d53086773d6484c16211ca1111",
+						"size": 3377,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "amd64",
+							"org.opencontainers.image.ref.name": "tianon/zz-staging:amd64-a285d89e66851f9af33b5204c388f3055732faf8ac1fdd9111d7a637e0bb4879@sha256:5366be6f564aece00c8b7b809a2bf784479869d53086773d6484c16211ca1111",
+							"vnd.docker.reference.digest": "sha256:ec60c73ab1b891fa5fc982774cb6dc27cd4de4bcc1d107503d8bfedf79fdc645"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						},
+						"artifactType": "application/vnd.dev.cosign.artifact.sig.v1+json"
+					}
+				],
+				"annotations": {
+					"com.docker.official-images.bashbrew.signed-by.label": "YubiKey 4239413 Slot 82",
+					"com.docker.official-images.bashbrew.signed-by.pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEG+1HMsDDAFXQrPkPi80/P4XmMsWJ\ndD5BxdeI7uvLPArqhqsB38LcTLiZ2iTwiITRwyqHlbnjXdvByWJAdaUWNQ==\n-----END PUBLIC KEY-----",
+					"org.opencontainers.image.ref.name": "tianon/zz-staging:amd64-a285d89e66851f9af33b5204c388f3055732faf8ac1fdd9111d7a637e0bb4879@sha256:b757c9dc23a343659da6ddfba602df596a2c1bb619bbc186b9b2f950833a9dab"
+				}
+			},
 			"sourceId": "ead5c5ff128e642974d48b0312cbc40683280dfb7bd183c32022c55267e2b313",
 			"arch": "amd64",
 			"parents": {
@@ -27694,7 +27896,18 @@
 						"org.opencontainers.image.ref.name": "debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0"
 					}
 				}
-			}
+			},
+			"prodSignatures": [
+				{
+					"mediaType": "application/vnd.dev.cosign.simplesigning.v1+json",
+					"digest": "sha256:92212e14d932615860784eb388d092a6d1c45b34474d62481cf7b60e415ecad0",
+					"size": 1306,
+					"annotations": {
+						"dev.cosignproject.cosign/signature": "MEQCIBRje5TuRPSZ+upfbcyaGOca7r133yhTkBgquWvEx36uAiBSxb5S96GzIwwld+i4m11xEvm+MHr1f1fJR4AACDJV7w==",
+						"vnd.docker.reference.digest": "sha256:ec60c73ab1b891fa5fc982774cb6dc27cd4de4bcc1d107503d8bfedf79fdc645"
+					}
+				}
+			]
 		},
 		"source": {
 			"sourceId": "ead5c5ff128e642974d48b0312cbc40683280dfb7bd183c32022c55267e2b313",
@@ -27936,7 +28149,68 @@
 		"buildId": "e1cd16ebe71a67c9ebcd19a0617a9babba56c4214630cad4c66bad1832255090",
 		"build": {
 			"img": "tianon/zz-staging:arm64v8-e1cd16ebe71a67c9ebcd19a0617a9babba56c4214630cad4c66bad1832255090",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:382acca39c2491d25f96d1e6a8afd845680f49ebf02a08242a949fa5ab9392bf",
+						"size": 1921,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "arm64v8",
+							"org.opencontainers.image.base.digest": "sha256:65d15c0ac2dd6639a130a05ffaf36b9d60697ef8d07125d79aecaaa9871bc97b",
+							"org.opencontainers.image.base.name": "debian:trixie-slim",
+							"org.opencontainers.image.created": "2026-12-01T03:55:36Z",
+							"org.opencontainers.image.ref.name": "tianon/zz-staging:arm64v8-e1cd16ebe71a67c9ebcd19a0617a9babba56c4214630cad4c66bad1832255090@sha256:382acca39c2491d25f96d1e6a8afd845680f49ebf02a08242a949fa5ab9392bf",
+							"org.opencontainers.image.revision": "abba2117267e3a281dcae5d0faaba4fa1d976bd5",
+							"org.opencontainers.image.source": "https://github.com/tianon/dockerfiles.git#abba2117267e3a281dcae5d0faaba4fa1d976bd5:nolibc",
+							"org.opencontainers.image.url": "https://hub.docker.com/r/tianon/nolibc",
+							"org.opencontainers.image.version": "linux-7.3.7"
+						},
+						"platform": {
+							"architecture": "arm64",
+							"os": "linux",
+							"variant": "v8"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:781f53675802af846562e9befbc88daa98dcfb02e79d5409173fd9767af6d67c",
+						"size": 838,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "arm64v8",
+							"org.opencontainers.image.ref.name": "tianon/zz-staging:arm64v8-e1cd16ebe71a67c9ebcd19a0617a9babba56c4214630cad4c66bad1832255090@sha256:781f53675802af846562e9befbc88daa98dcfb02e79d5409173fd9767af6d67c",
+							"vnd.docker.reference.digest": "sha256:382acca39c2491d25f96d1e6a8afd845680f49ebf02a08242a949fa5ab9392bf",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:8527b4ee21b590d0b7b2e850c10a5e80df977f3f2a8c413a1fac09c406eea9ec",
+						"size": 3427,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "arm64v8",
+							"org.opencontainers.image.ref.name": "tianon/zz-staging:arm64v8-e1cd16ebe71a67c9ebcd19a0617a9babba56c4214630cad4c66bad1832255090@sha256:8527b4ee21b590d0b7b2e850c10a5e80df977f3f2a8c413a1fac09c406eea9ec",
+							"vnd.docker.reference.digest": "sha256:382acca39c2491d25f96d1e6a8afd845680f49ebf02a08242a949fa5ab9392bf"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						},
+						"artifactType": "application/vnd.dev.cosign.artifact.sig.v1+json"
+					}
+				],
+				"annotations": {
+					"com.docker.official-images.bashbrew.signed-by.label": "YubiKey 4239413 Slot 82",
+					"com.docker.official-images.bashbrew.signed-by.pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEG+1HMsDDAFXQrPkPi80/P4XmMsWJ\ndD5BxdeI7uvLPArqhqsB38LcTLiZ2iTwiITRwyqHlbnjXdvByWJAdaUWNQ==\n-----END PUBLIC KEY-----",
+					"org.opencontainers.image.ref.name": "tianon/zz-staging:arm64v8-e1cd16ebe71a67c9ebcd19a0617a9babba56c4214630cad4c66bad1832255090@sha256:58edf7109a8546a4e68e2d38f49b869cb3d74eef927af7e47353c3906c9de0f8"
+				}
+			},
 			"sourceId": "ead5c5ff128e642974d48b0312cbc40683280dfb7bd183c32022c55267e2b313",
 			"arch": "arm64v8",
 			"parents": {
@@ -27987,7 +28261,18 @@
 						"org.opencontainers.image.ref.name": "debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0"
 					}
 				}
-			}
+			},
+			"prodSignatures": [
+				{
+					"mediaType": "application/vnd.dev.cosign.simplesigning.v1+json",
+					"digest": "sha256:9a8790e7dcea1263fa48988abf0cb0dba136f9aebf69c94c051666bc34b0104f",
+					"size": 1329,
+					"annotations": {
+						"dev.cosignproject.cosign/signature": "MEYCIQDlfgnazSdbWiSbRXS/LGsG1on2reQm18lPouaERuopfAIhAP47zIvHHM0sNP7fhvDtcU7B1VWn8X4KGBgAeq9z5nUm",
+						"vnd.docker.reference.digest": "sha256:382acca39c2491d25f96d1e6a8afd845680f49ebf02a08242a949fa5ab9392bf"
+					}
+				}
+			]
 		},
 		"source": {
 			"sourceId": "ead5c5ff128e642974d48b0312cbc40683280dfb7bd183c32022c55267e2b313",
@@ -28034,7 +28319,67 @@
 		"buildId": "c8a2d065ff2166cfd6109fbac020e27e5835399f51cc9177153ec02244d80370",
 		"build": {
 			"img": "tianon/zz-staging:i386-c8a2d065ff2166cfd6109fbac020e27e5835399f51cc9177153ec02244d80370",
-			"resolved": null,
+			"resolved": {
+				"schemaVersion": 2,
+				"mediaType": "application/vnd.oci.image.index.v1+json",
+				"manifests": [
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:235b5301ce578fc3c094b9dec30c3a53557fafb25c1977e09db5eb8ce5431d13",
+						"size": 1918,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "i386",
+							"org.opencontainers.image.base.digest": "sha256:9f05730e97d2da57ce34a42f7c410db6bcb7b4823675d8452cbfc4eaca80c30a",
+							"org.opencontainers.image.base.name": "debian:trixie-slim",
+							"org.opencontainers.image.created": "2026-12-01T03:54:57Z",
+							"org.opencontainers.image.ref.name": "tianon/zz-staging:i386-c8a2d065ff2166cfd6109fbac020e27e5835399f51cc9177153ec02244d80370@sha256:235b5301ce578fc3c094b9dec30c3a53557fafb25c1977e09db5eb8ce5431d13",
+							"org.opencontainers.image.revision": "abba2117267e3a281dcae5d0faaba4fa1d976bd5",
+							"org.opencontainers.image.source": "https://github.com/tianon/dockerfiles.git#abba2117267e3a281dcae5d0faaba4fa1d976bd5:nolibc",
+							"org.opencontainers.image.url": "https://hub.docker.com/r/tianon/nolibc",
+							"org.opencontainers.image.version": "linux-7.3.7"
+						},
+						"platform": {
+							"architecture": "386",
+							"os": "linux"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:e84f6946470ff6e56ad18907804550d28ca627019e0a8da8c5e9f7c8e9d3040f",
+						"size": 838,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "i386",
+							"org.opencontainers.image.ref.name": "tianon/zz-staging:i386-c8a2d065ff2166cfd6109fbac020e27e5835399f51cc9177153ec02244d80370@sha256:e84f6946470ff6e56ad18907804550d28ca627019e0a8da8c5e9f7c8e9d3040f",
+							"vnd.docker.reference.digest": "sha256:235b5301ce578fc3c094b9dec30c3a53557fafb25c1977e09db5eb8ce5431d13",
+							"vnd.docker.reference.type": "attestation-manifest"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						}
+					},
+					{
+						"mediaType": "application/vnd.oci.image.manifest.v1+json",
+						"digest": "sha256:1ec2856616fac724aa5c104f934b1de2c7da6ae6f02b62620ee9a406bfaf9759",
+						"size": 3370,
+						"annotations": {
+							"com.docker.official-images.bashbrew.arch": "i386",
+							"org.opencontainers.image.ref.name": "tianon/zz-staging:i386-c8a2d065ff2166cfd6109fbac020e27e5835399f51cc9177153ec02244d80370@sha256:1ec2856616fac724aa5c104f934b1de2c7da6ae6f02b62620ee9a406bfaf9759",
+							"vnd.docker.reference.digest": "sha256:235b5301ce578fc3c094b9dec30c3a53557fafb25c1977e09db5eb8ce5431d13"
+						},
+						"platform": {
+							"architecture": "unknown",
+							"os": "unknown"
+						},
+						"artifactType": "application/vnd.dev.cosign.artifact.sig.v1+json"
+					}
+				],
+				"annotations": {
+					"com.docker.official-images.bashbrew.signed-by.label": "YubiKey 4239413 Slot 82",
+					"com.docker.official-images.bashbrew.signed-by.pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEG+1HMsDDAFXQrPkPi80/P4XmMsWJ\ndD5BxdeI7uvLPArqhqsB38LcTLiZ2iTwiITRwyqHlbnjXdvByWJAdaUWNQ==\n-----END PUBLIC KEY-----",
+					"org.opencontainers.image.ref.name": "tianon/zz-staging:i386-c8a2d065ff2166cfd6109fbac020e27e5835399f51cc9177153ec02244d80370@sha256:a536fcb42f25a6ee166ba30a8d286e4a052063d996e7a0f19b59856044b50de6"
+				}
+			},
 			"sourceId": "ead5c5ff128e642974d48b0312cbc40683280dfb7bd183c32022c55267e2b313",
 			"arch": "i386",
 			"parents": {
@@ -28084,7 +28429,18 @@
 						"org.opencontainers.image.ref.name": "debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0"
 					}
 				}
-			}
+			},
+			"prodSignatures": [
+				{
+					"mediaType": "application/vnd.dev.cosign.simplesigning.v1+json",
+					"digest": "sha256:b8f27146d902f19f693e3638abaac1971620ffc11931fcda67f75b7999ce1d73",
+					"size": 1303,
+					"annotations": {
+						"dev.cosignproject.cosign/signature": "MEUCIHhEkXSjxyPTE7xtnTCJVupnLvF75HcMzLpDdiKG8b+7AiEAgTDRPWMIdCvX308bXC+p4MslRDTatjsgQrRnpj2nFOQ=",
+						"vnd.docker.reference.digest": "sha256:235b5301ce578fc3c094b9dec30c3a53557fafb25c1977e09db5eb8ce5431d13"
+					}
+				}
+			]
 		},
 		"source": {
 			"sourceId": "ead5c5ff128e642974d48b0312cbc40683280dfb7bd183c32022c55267e2b313",
@@ -37653,6 +38009,365 @@
 						"os": "linux"
 					},
 					"parents": {
+						"scratch": {
+							"sourceId": null,
+							"pin": null
+						}
+					}
+				}
+			}
+		}
+	},
+	"dc0dae80857b62fa0669ce7eed85cbfbf69b11f8338c6d39811377ba14349cbe": {
+		"buildId": "dc0dae80857b62fa0669ce7eed85cbfbf69b11f8338c6d39811377ba14349cbe",
+		"build": {
+			"img": "tianon/zz-staging:amd64-dc0dae80857b62fa0669ce7eed85cbfbf69b11f8338c6d39811377ba14349cbe",
+			"resolved": null,
+			"sourceId": "72297bde860e408ba1321f761741657c9dd61bdf3b485b75f8c3be04e7303ad1",
+			"arch": "amd64",
+			"parents": {
+				"tianon/nolibc:latest": "sha256:ec60c73ab1b891fa5fc982774cb6dc27cd4de4bcc1d107503d8bfedf79fdc645"
+			},
+			"resolvedParents": {
+				"tianon/nolibc:latest": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:ec60c73ab1b891fa5fc982774cb6dc27cd4de4bcc1d107503d8bfedf79fdc645",
+							"size": 1919,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "amd64",
+								"org.opencontainers.image.base.digest": "sha256:ab3b3c8c5159eebfca4376430132d53c4d425f869c765ecbe47177a030da575d",
+								"org.opencontainers.image.base.name": "debian:trixie-slim",
+								"org.opencontainers.image.created": "2026-12-01T03:54:19Z",
+								"org.opencontainers.image.ref.name": "tianon/zz-staging:amd64-a285d89e66851f9af33b5204c388f3055732faf8ac1fdd9111d7a637e0bb4879@sha256:ec60c73ab1b891fa5fc982774cb6dc27cd4de4bcc1d107503d8bfedf79fdc645",
+								"org.opencontainers.image.revision": "abba2117267e3a281dcae5d0faaba4fa1d976bd5",
+								"org.opencontainers.image.source": "https://github.com/tianon/dockerfiles.git#abba2117267e3a281dcae5d0faaba4fa1d976bd5:nolibc",
+								"org.opencontainers.image.url": "https://hub.docker.com/r/tianon/nolibc",
+								"org.opencontainers.image.version": "linux-7.3.7"
+							},
+							"platform": {
+								"architecture": "amd64",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:d86f27e322a9d23eebeef642635bbcbb11ecf63d75a9cf5b041184c2578a7883",
+							"size": 838,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "amd64",
+								"org.opencontainers.image.ref.name": "tianon/zz-staging:amd64-a285d89e66851f9af33b5204c388f3055732faf8ac1fdd9111d7a637e0bb4879@sha256:d86f27e322a9d23eebeef642635bbcbb11ecf63d75a9cf5b041184c2578a7883",
+								"vnd.docker.reference.digest": "sha256:ec60c73ab1b891fa5fc982774cb6dc27cd4de4bcc1d107503d8bfedf79fdc645",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:5366be6f564aece00c8b7b809a2bf784479869d53086773d6484c16211ca1111",
+							"size": 3377,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "amd64",
+								"org.opencontainers.image.ref.name": "tianon/zz-staging:amd64-a285d89e66851f9af33b5204c388f3055732faf8ac1fdd9111d7a637e0bb4879@sha256:5366be6f564aece00c8b7b809a2bf784479869d53086773d6484c16211ca1111",
+								"vnd.docker.reference.digest": "sha256:ec60c73ab1b891fa5fc982774cb6dc27cd4de4bcc1d107503d8bfedf79fdc645"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							},
+							"artifactType": "application/vnd.dev.cosign.artifact.sig.v1+json"
+						}
+					],
+					"annotations": {
+						"com.docker.official-images.bashbrew.signed-by.label": "YubiKey 4239413 Slot 82",
+						"com.docker.official-images.bashbrew.signed-by.pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEG+1HMsDDAFXQrPkPi80/P4XmMsWJ\ndD5BxdeI7uvLPArqhqsB38LcTLiZ2iTwiITRwyqHlbnjXdvByWJAdaUWNQ==\n-----END PUBLIC KEY-----",
+						"org.opencontainers.image.ref.name": "tianon/zz-staging:amd64-a285d89e66851f9af33b5204c388f3055732faf8ac1fdd9111d7a637e0bb4879@sha256:b757c9dc23a343659da6ddfba602df596a2c1bb619bbc186b9b2f950833a9dab"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "72297bde860e408ba1321f761741657c9dd61bdf3b485b75f8c3be04e7303ad1",
+			"reproducibleGitChecksum": "19492c561fcc1e5eeec1c277f17f529557a4c7ca8e81bddb18a461661a82a007",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/tianon/dockerfiles.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "7ad3251621436763317fcdc2cfc276c63130c8de",
+					"Directory": "sleeping-beauty",
+					"File": "Dockerfile.nolibc",
+					"Builder": "",
+					"SOURCE_DATE_EPOCH": 1782015095
+				}
+			],
+			"arches": {
+				"amd64": {
+					"tags": [
+						"tianon/sleeping-beauty:nolibc"
+					],
+					"archTags": [],
+					"froms": [
+						"tianon/nolibc:latest",
+						"scratch",
+						"tianon/nolibc:latest"
+					],
+					"lastStageFrom": "scratch",
+					"platformString": "linux/amd64",
+					"platform": {
+						"architecture": "amd64",
+						"os": "linux"
+					},
+					"parents": {
+						"tianon/nolibc:latest": {
+							"sourceId": "ead5c5ff128e642974d48b0312cbc40683280dfb7bd183c32022c55267e2b313",
+							"pin": null
+						},
+						"scratch": {
+							"sourceId": null,
+							"pin": null
+						}
+					}
+				}
+			}
+		}
+	},
+	"e73b1e3b79aab749fc46599b4ca33a2e84438b7767b85030d1198c9e39a20770": {
+		"buildId": "e73b1e3b79aab749fc46599b4ca33a2e84438b7767b85030d1198c9e39a20770",
+		"build": {
+			"img": "tianon/zz-staging:arm64v8-e73b1e3b79aab749fc46599b4ca33a2e84438b7767b85030d1198c9e39a20770",
+			"resolved": null,
+			"sourceId": "72297bde860e408ba1321f761741657c9dd61bdf3b485b75f8c3be04e7303ad1",
+			"arch": "arm64v8",
+			"parents": {
+				"tianon/nolibc:latest": "sha256:382acca39c2491d25f96d1e6a8afd845680f49ebf02a08242a949fa5ab9392bf"
+			},
+			"resolvedParents": {
+				"tianon/nolibc:latest": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:382acca39c2491d25f96d1e6a8afd845680f49ebf02a08242a949fa5ab9392bf",
+							"size": 1921,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "arm64v8",
+								"org.opencontainers.image.base.digest": "sha256:65d15c0ac2dd6639a130a05ffaf36b9d60697ef8d07125d79aecaaa9871bc97b",
+								"org.opencontainers.image.base.name": "debian:trixie-slim",
+								"org.opencontainers.image.created": "2026-12-01T03:55:36Z",
+								"org.opencontainers.image.ref.name": "tianon/zz-staging:arm64v8-e1cd16ebe71a67c9ebcd19a0617a9babba56c4214630cad4c66bad1832255090@sha256:382acca39c2491d25f96d1e6a8afd845680f49ebf02a08242a949fa5ab9392bf",
+								"org.opencontainers.image.revision": "abba2117267e3a281dcae5d0faaba4fa1d976bd5",
+								"org.opencontainers.image.source": "https://github.com/tianon/dockerfiles.git#abba2117267e3a281dcae5d0faaba4fa1d976bd5:nolibc",
+								"org.opencontainers.image.url": "https://hub.docker.com/r/tianon/nolibc",
+								"org.opencontainers.image.version": "linux-7.3.7"
+							},
+							"platform": {
+								"architecture": "arm64",
+								"os": "linux",
+								"variant": "v8"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:781f53675802af846562e9befbc88daa98dcfb02e79d5409173fd9767af6d67c",
+							"size": 838,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "arm64v8",
+								"org.opencontainers.image.ref.name": "tianon/zz-staging:arm64v8-e1cd16ebe71a67c9ebcd19a0617a9babba56c4214630cad4c66bad1832255090@sha256:781f53675802af846562e9befbc88daa98dcfb02e79d5409173fd9767af6d67c",
+								"vnd.docker.reference.digest": "sha256:382acca39c2491d25f96d1e6a8afd845680f49ebf02a08242a949fa5ab9392bf",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:8527b4ee21b590d0b7b2e850c10a5e80df977f3f2a8c413a1fac09c406eea9ec",
+							"size": 3427,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "arm64v8",
+								"org.opencontainers.image.ref.name": "tianon/zz-staging:arm64v8-e1cd16ebe71a67c9ebcd19a0617a9babba56c4214630cad4c66bad1832255090@sha256:8527b4ee21b590d0b7b2e850c10a5e80df977f3f2a8c413a1fac09c406eea9ec",
+								"vnd.docker.reference.digest": "sha256:382acca39c2491d25f96d1e6a8afd845680f49ebf02a08242a949fa5ab9392bf"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							},
+							"artifactType": "application/vnd.dev.cosign.artifact.sig.v1+json"
+						}
+					],
+					"annotations": {
+						"com.docker.official-images.bashbrew.signed-by.label": "YubiKey 4239413 Slot 82",
+						"com.docker.official-images.bashbrew.signed-by.pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEG+1HMsDDAFXQrPkPi80/P4XmMsWJ\ndD5BxdeI7uvLPArqhqsB38LcTLiZ2iTwiITRwyqHlbnjXdvByWJAdaUWNQ==\n-----END PUBLIC KEY-----",
+						"org.opencontainers.image.ref.name": "tianon/zz-staging:arm64v8-e1cd16ebe71a67c9ebcd19a0617a9babba56c4214630cad4c66bad1832255090@sha256:58edf7109a8546a4e68e2d38f49b869cb3d74eef927af7e47353c3906c9de0f8"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "72297bde860e408ba1321f761741657c9dd61bdf3b485b75f8c3be04e7303ad1",
+			"reproducibleGitChecksum": "19492c561fcc1e5eeec1c277f17f529557a4c7ca8e81bddb18a461661a82a007",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/tianon/dockerfiles.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "7ad3251621436763317fcdc2cfc276c63130c8de",
+					"Directory": "sleeping-beauty",
+					"File": "Dockerfile.nolibc",
+					"Builder": "",
+					"SOURCE_DATE_EPOCH": 1782015095
+				}
+			],
+			"arches": {
+				"arm64v8": {
+					"tags": [
+						"tianon/sleeping-beauty:nolibc"
+					],
+					"archTags": [],
+					"froms": [
+						"tianon/nolibc:latest",
+						"scratch",
+						"tianon/nolibc:latest"
+					],
+					"lastStageFrom": "scratch",
+					"platformString": "linux/arm64/v8",
+					"platform": {
+						"architecture": "arm64",
+						"os": "linux",
+						"variant": "v8"
+					},
+					"parents": {
+						"tianon/nolibc:latest": {
+							"sourceId": "ead5c5ff128e642974d48b0312cbc40683280dfb7bd183c32022c55267e2b313",
+							"pin": null
+						},
+						"scratch": {
+							"sourceId": null,
+							"pin": null
+						}
+					}
+				}
+			}
+		}
+	},
+	"37f506322b5dc02be89d5f736ff0a1661ddd3e84ab7621b3aa3974c3b17b61ec": {
+		"buildId": "37f506322b5dc02be89d5f736ff0a1661ddd3e84ab7621b3aa3974c3b17b61ec",
+		"build": {
+			"img": "tianon/zz-staging:i386-37f506322b5dc02be89d5f736ff0a1661ddd3e84ab7621b3aa3974c3b17b61ec",
+			"resolved": null,
+			"sourceId": "72297bde860e408ba1321f761741657c9dd61bdf3b485b75f8c3be04e7303ad1",
+			"arch": "i386",
+			"parents": {
+				"tianon/nolibc:latest": "sha256:235b5301ce578fc3c094b9dec30c3a53557fafb25c1977e09db5eb8ce5431d13"
+			},
+			"resolvedParents": {
+				"tianon/nolibc:latest": {
+					"schemaVersion": 2,
+					"mediaType": "application/vnd.oci.image.index.v1+json",
+					"manifests": [
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:235b5301ce578fc3c094b9dec30c3a53557fafb25c1977e09db5eb8ce5431d13",
+							"size": 1918,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "i386",
+								"org.opencontainers.image.base.digest": "sha256:9f05730e97d2da57ce34a42f7c410db6bcb7b4823675d8452cbfc4eaca80c30a",
+								"org.opencontainers.image.base.name": "debian:trixie-slim",
+								"org.opencontainers.image.created": "2026-12-01T03:54:57Z",
+								"org.opencontainers.image.ref.name": "tianon/zz-staging:i386-c8a2d065ff2166cfd6109fbac020e27e5835399f51cc9177153ec02244d80370@sha256:235b5301ce578fc3c094b9dec30c3a53557fafb25c1977e09db5eb8ce5431d13",
+								"org.opencontainers.image.revision": "abba2117267e3a281dcae5d0faaba4fa1d976bd5",
+								"org.opencontainers.image.source": "https://github.com/tianon/dockerfiles.git#abba2117267e3a281dcae5d0faaba4fa1d976bd5:nolibc",
+								"org.opencontainers.image.url": "https://hub.docker.com/r/tianon/nolibc",
+								"org.opencontainers.image.version": "linux-7.3.7"
+							},
+							"platform": {
+								"architecture": "386",
+								"os": "linux"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:e84f6946470ff6e56ad18907804550d28ca627019e0a8da8c5e9f7c8e9d3040f",
+							"size": 838,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "i386",
+								"org.opencontainers.image.ref.name": "tianon/zz-staging:i386-c8a2d065ff2166cfd6109fbac020e27e5835399f51cc9177153ec02244d80370@sha256:e84f6946470ff6e56ad18907804550d28ca627019e0a8da8c5e9f7c8e9d3040f",
+								"vnd.docker.reference.digest": "sha256:235b5301ce578fc3c094b9dec30c3a53557fafb25c1977e09db5eb8ce5431d13",
+								"vnd.docker.reference.type": "attestation-manifest"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							}
+						},
+						{
+							"mediaType": "application/vnd.oci.image.manifest.v1+json",
+							"digest": "sha256:1ec2856616fac724aa5c104f934b1de2c7da6ae6f02b62620ee9a406bfaf9759",
+							"size": 3370,
+							"annotations": {
+								"com.docker.official-images.bashbrew.arch": "i386",
+								"org.opencontainers.image.ref.name": "tianon/zz-staging:i386-c8a2d065ff2166cfd6109fbac020e27e5835399f51cc9177153ec02244d80370@sha256:1ec2856616fac724aa5c104f934b1de2c7da6ae6f02b62620ee9a406bfaf9759",
+								"vnd.docker.reference.digest": "sha256:235b5301ce578fc3c094b9dec30c3a53557fafb25c1977e09db5eb8ce5431d13"
+							},
+							"platform": {
+								"architecture": "unknown",
+								"os": "unknown"
+							},
+							"artifactType": "application/vnd.dev.cosign.artifact.sig.v1+json"
+						}
+					],
+					"annotations": {
+						"com.docker.official-images.bashbrew.signed-by.label": "YubiKey 4239413 Slot 82",
+						"com.docker.official-images.bashbrew.signed-by.pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEG+1HMsDDAFXQrPkPi80/P4XmMsWJ\ndD5BxdeI7uvLPArqhqsB38LcTLiZ2iTwiITRwyqHlbnjXdvByWJAdaUWNQ==\n-----END PUBLIC KEY-----",
+						"org.opencontainers.image.ref.name": "tianon/zz-staging:i386-c8a2d065ff2166cfd6109fbac020e27e5835399f51cc9177153ec02244d80370@sha256:a536fcb42f25a6ee166ba30a8d286e4a052063d996e7a0f19b59856044b50de6"
+					}
+				}
+			}
+		},
+		"source": {
+			"sourceId": "72297bde860e408ba1321f761741657c9dd61bdf3b485b75f8c3be04e7303ad1",
+			"reproducibleGitChecksum": "19492c561fcc1e5eeec1c277f17f529557a4c7ca8e81bddb18a461661a82a007",
+			"entries": [
+				{
+					"GitRepo": "https://github.com/tianon/dockerfiles.git",
+					"GitFetch": "refs/heads/master",
+					"GitCommit": "7ad3251621436763317fcdc2cfc276c63130c8de",
+					"Directory": "sleeping-beauty",
+					"File": "Dockerfile.nolibc",
+					"Builder": "",
+					"SOURCE_DATE_EPOCH": 1782015095
+				}
+			],
+			"arches": {
+				"i386": {
+					"tags": [
+						"tianon/sleeping-beauty:nolibc"
+					],
+					"archTags": [],
+					"froms": [
+						"tianon/nolibc:latest",
+						"scratch",
+						"tianon/nolibc:latest"
+					],
+					"lastStageFrom": "scratch",
+					"platformString": "linux/386",
+					"platform": {
+						"architecture": "386",
+						"os": "linux"
+					},
+					"parents": {
+						"tianon/nolibc:latest": {
+							"sourceId": "ead5c5ff128e642974d48b0312cbc40683280dfb7bd183c32022c55267e2b313",
+							"pin": null
+						},
 						"scratch": {
 							"sourceId": null,
 							"pin": null
